@@ -1,0 +1,377 @@
+{
+  "app": "lessons-platform",
+  "mode": "static",
+  "generatedAt": 1795965076456,
+  "files": [
+    {
+      "id": "exrice dans le infromatique.pdf",
+      "name": "exrice dans le infromatique.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 34334,
+      "date": 1794997399584,
+      "url": "exrice%20dans%20le%20infromatique.pdf"
+    },
+    {
+      "id": "الفرض التاني الفلسفة.pdf",
+      "name": "الفرض التاني الفلسفة.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 934812,
+      "date": 1794990158012,
+      "url": "%D8%A7%D9%84%D9%81%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AA%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9.pdf"
+    },
+    {
+      "id": "sirie dans order R.pdf",
+      "name": "sirie dans order R.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 566870,
+      "date": 1794940738206,
+      "url": "sirie%20dans%20order%20R.pdf"
+    },
+    {
+      "id": "امتحان الاول للفسلفة.pdf",
+      "name": "امتحان الاول للفسلفة.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 200575,
+      "date": 1794838066555,
+      "url": "%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%20%D9%84%D9%84%D9%81%D8%B3%D9%84%D9%81%D8%A9.pdf"
+    },
+    {
+      "id": "structure-de-base-d-un-ordinateur.pdf",
+      "name": "structure-de-base-d-un-ordinateur.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 405311,
+      "date": 1794551504646,
+      "url": "structure-de-base-d-un-ordinateur.pdf"
+    },
+    {
+      "id": "التحولات الفكرية.pdf",
+      "name": "التحولات الفكرية.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 703695,
+      "date": 1793908898882,
+      "url": "%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%D9%8A%D8%A9.pdf"
+    },
+    {
+      "id": "cour 4 svt  ecologique.pdf",
+      "name": "cour 4 svt  ecologique.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 1297337,
+      "date": 1793442955988,
+      "url": "cour%204%20svt%20%20ecologique.pdf"
+    },
+    {
+      "id": "دروس الفلسفة.pdf",
+      "name": "دروس الفلسفة.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 1207217,
+      "date": 1793371434261,
+      "url": "%D8%AF%D8%B1%D9%88%D8%B3%20%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9.pdf"
+    },
+    {
+      "id": "control svt 3.pdf",
+      "name": "control svt 3.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 5656488,
+      "date": 1793015559052,
+      "url": "control%20svt%203.pdf"
+    },
+    {
+      "id": "control 2 svt.pdf",
+      "name": "control 2 svt.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 103723,
+      "date": 1792788755730,
+      "url": "control%202%20svt.pdf"
+    },
+    {
+      "id": "الامتحان الاول في التربية الاسلامية.pdf",
+      "name": "الامتحان الاول في التربية الاسلامية.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 117457,
+      "date": 1792686610900,
+      "url": "%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9.pdf"
+    },
+    {
+      "id": "cour 3 la sorite ecologique.pdf",
+      "name": "cour 3 la sorite ecologique.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 1333784,
+      "date": 1792656679899,
+      "url": "cour%203%20la%20sorite%20ecologique.pdf"
+    },
+    {
+      "id": "ordre-r.pdf",
+      "name": "ordre-r.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 211818,
+      "date": 1792393457670,
+      "url": "ordre-r.pdf"
+    },
+    {
+      "id": "cour dans la sortie ecologique.pdf",
+      "name": "cour dans la sortie ecologique.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 255213,
+      "date": 1792255249830,
+      "url": "cour%20dans%20la%20sortie%20ecologique.pdf"
+    },
+    {
+      "id": "calcul-vectoriel-serie.pdf",
+      "name": "calcul-vectoriel-serie.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 82514,
+      "date": 1791966455890,
+      "url": "calcul-vectoriel-serie.pdf"
+    },
+    {
+      "id": "control 1 semset 1  math .pdf",
+      "name": "control 1 semset 1  math .pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 92031,
+      "date": 1791959208350,
+      "url": "control%201%20semset%201%20%20math%20.pdf"
+    },
+    {
+      "id": "arithmetique-new.pdf",
+      "name": "arithmetique-new.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 235903,
+      "date": 1791729338200,
+      "url": "arithmetique-new.pdf"
+    },
+    {
+      "id": "في رحاب التربية السلاميات.pdf",
+      "name": "في رحاب التربية السلاميات.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 7369736,
+      "date": 1791266692020,
+      "url": "%D9%81%D9%8A%20%D8%B1%D8%AD%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A7%D8%AA.pdf"
+    },
+    {
+      "id": "calcul-vectoriel.pdf",
+      "name": "calcul-vectoriel.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 204003,
+      "date": 1791056006000,
+      "url": "calcul-vectoriel.pdf"
+    },
+    {
+      "id": "sirie la artmitique lydare 9.pdf",
+      "name": "sirie la artmitique lydare 9.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 190640,
+      "date": 1790594249040,
+      "url": "sirie%20la%20artmitique%20lydare%209.pdf"
+    },
+    {
+      "id": "sirie lydar math 9.pdf",
+      "name": "sirie lydar math 9.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 190640,
+      "date": 1790364734260,
+      "url": "sirie%20lydar%20math%209.pdf"
+    },
+    {
+      "id": "ilide.info-cours-physique-chimie-s1-s2-tc-inter-prof-aaniba-www-adrarphysic-fr-pr_af8dcce28a7b7674ae0f2b2e71613412.pdf",
+      "name": "ilide.info-cours-physique-chimie-s1-s2-tc-inter-prof-aaniba-www-adrarphysic-fr-pr_af8dcce28a7b7674ae0f2b2e71613412.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 7210203,
+      "date": 1790164981050,
+      "url": "ilide.info-cours-physique-chimie-s1-s2-tc-inter-prof-aaniba-www-adrarphysic-fr-pr_af8dcce28a7b7674ae0f2b2e71613412.pdf"
+    },
+    {
+      "id": "tour les cour cahier back expers.pdf",
+      "name": "tour les cour cahier back expers.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 15546784,
+      "date": 1789553400000,
+      "url": "tour%20les%20cour%20cahier%20back%20expers.pdf"
+    },
+    {
+      "id": "sirie 8 exrcice arithmethique dans n  lydex.pdf",
+      "name": "sirie 8 exrcice arithmethique dans n  lydex.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 166560,
+      "date": 1789540490000,
+      "url": "sirie%208%20exrcice%20arithmethique%20dans%20n%20%20lydex.pdf"
+    },
+    {
+      "id": "cour de la sortie eclogique tctf.pdf",
+      "name": "cour de la sortie eclogique tctf.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 11502043,
+      "date": 1789196282000,
+      "url": "cour%20de%20la%20sortie%20eclogique%20tctf.pdf"
+    },
+    {
+      "id": "control 1  svt  .pdf",
+      "name": "control 1  svt  .pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 555932,
+      "date": 1789111354000,
+      "url": "control%201%20%20svt%20%20.pdf"
+    },
+    {
+      "id": "la gravitation unverselle sirie 6.pdf",
+      "name": "la gravitation unverselle sirie 6.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 444937,
+      "date": 1788938514000,
+      "url": "la%20gravitation%20unverselle%20sirie%206.pdf"
+    },
+    {
+      "id": "sirie7 arthmetique dans n.pdf",
+      "name": "sirie7 arthmetique dans n.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 399075,
+      "date": 1788506364000,
+      "url": "sirie7%20arthmetique%20dans%20n.pdf"
+    },
+    {
+      "id": "siie 6 arithmetique dans n.pdf",
+      "name": "siie 6 arithmetique dans n.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 360235,
+      "date": 1788017618000,
+      "url": "siie%206%20arithmetique%20dans%20n.pdf"
+    },
+    {
+      "id": "la-gravitation-universelle-serie 5.pdf",
+      "name": "la-gravitation-universelle-serie 5.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 357013,
+      "date": 1788017284000,
+      "url": "la-gravitation-universelle-serie%205.pdf"
+    },
+    {
+      "id": "la gravitation universelle sirie 4.pdf",
+      "name": "la gravitation universelle sirie 4.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 716332,
+      "date": 1788017252000,
+      "url": "la%20gravitation%20universelle%20sirie%204.pdf"
+    },
+    {
+      "id": "la gravitation universellle sirie 3.pdf",
+      "name": "la gravitation universellle sirie 3.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 584548,
+      "date": 1787988548000,
+      "url": "la%20gravitation%20universellle%20sirie%203.pdf"
+    },
+    {
+      "id": "sirie 2 gravitation unverselle.pdf",
+      "name": "sirie 2 gravitation unverselle.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 302298,
+      "date": 1787272156000,
+      "url": "sirie%202%20gravitation%20unverselle.pdf"
+    },
+    {
+      "id": "la-gravitation-universelle-activites-2.pdf",
+      "name": "la-gravitation-universelle-activites-2.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 560990,
+      "date": 1787271544000,
+      "url": "la-gravitation-universelle-activites-2.pdf"
+    },
+    {
+      "id": "sirie 5 arithmetique dans N.pdf",
+      "name": "sirie 5 arithmetique dans N.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 231856,
+      "date": 1787080254000,
+      "url": "sirie%205%20arithmetique%20dans%20N.pdf"
+    },
+    {
+      "id": "sirie 4 arithmetique dans  n.pdf",
+      "name": "sirie 4 arithmetique dans  n.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 162888,
+      "date": 1786994158000,
+      "url": "sirie%204%20arithmetique%20dans%20%20n.pdf"
+    },
+    {
+      "id": "sirie arithmetique dans in n sirei 3.pdf",
+      "name": "sirie arithmetique dans in n sirei 3.pdf",
+      "title": null,
+      "subject": null,
+      "category": null,
+      "size": 441956,
+      "date": 1786980324000,
+      "url": "sirie%20arithmetique%20dans%20in%20n%20sirei%203.pdf"
+    }
+  ]
+}
